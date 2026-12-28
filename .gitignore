@@ -1,0 +1,16 @@
+.private/
+.venv/
+__pycache__/
+*.pyc
+.env*
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.webp
+scene.json
+review.json

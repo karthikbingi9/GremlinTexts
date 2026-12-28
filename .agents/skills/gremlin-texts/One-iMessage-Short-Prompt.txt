@@ -1,0 +1,116 @@
+FIRST RESPONSE
+
+When I send this prompt, reply with exactly these two sentences and end your turn.
+
+What’s your idea for this Short? One sentence is enough.
+
+Wait for my answer. Don’t suggest ideas, write a script, generate assets, run tools or begin production yet. The rest of this prompt applies only after I reply.
+
+THE PROJECT
+
+Make exactly ONE original, fictional, dark-mode iMessage comedy YouTube Short based on my idea. Write natural American English for viewers aged 16–30. Keep everything private. Never publish, schedule, send real texts or share externally.
+
+I direct the story. You handle writing, performances, visuals, editing, rendering, inspection and repairs. Keep my premise and any details I specify. Fill in missing details creatively. If I ask you to surprise me, pick one premise and use it as my idea.
+
+AFTER I GIVE YOU MY IDEA
+
+Start full production immediately. My idea is the only input you need. Do not ask follow-up questions, request approval, create a demo or send a preview. Keep all planning, drafts and tests private.
+
+• Establish the premise, who’s texting whom, what each wants and why it matters right now.
+• Plan the first three seconds with both messages, the opening photo concept and the exact question a muted viewer should be asking.
+• Draft the full numbered text thread with speaker names and rough timestamps. Mark photos between messages. Include the last line. Check the text count, spoken word count and estimated runtime.
+• Check how the early clue changes meaning at the end. Choose the two voices, their emotional shifts and one parkour biome.
+
+Create the actual photos, voice performances and gameplay. Run all internal tests, render the entire Short, inspect it, repair defects and recheck without waiting for another message. Deliver one finished MP4 with the quality results and upload copy below. Never treat an excerpt, script or plan as the finished video.
+
+STORY AND FIRST THREE SECONDS
+
+Write the ending early. Draft three possible last lines privately. Choose the shortest funny answer that resolves the opening and makes an earlier word, object or behavior newly funny. Establish the viewer’s first assumption, the actual explanation and the clue supporting both.
+
+Privately draft 10 openings for this one idea. Vary the accusation, reply, photo evidence and payoff together. Try a late warning, suspiciously specific denial, mutual discovery or confession disguised as a favor. Compare the two strongest for clarity, surprise, curiosity, humor and payoff.
+
+• Frame 0 — Show the first bubble fully formed. Start the emotional first word immediately. Open mid-incident with a personal accusation, warning, confession or discovery, ideally 4–9 words. Put the surprising noun or action early. Show Photo 1 immediately when it clarifies the problem.
+• First second (frames 0–29) — Make the viewer need the next text at a glance. This is the highest creative priority. Aim for 4–6 words. Put the most surprising action or object in the first 2–3 words. If the photo carries the surprise, show that detail large and clear from frame 0 and lead with why it matters to the sender. Make one familiar thing feel instantly wrong in this specific relationship. Let the viewer see what happened and wonder how the other person could possibly explain it. Start the voice mid-emotion, with the stress on the word that makes the situation outrageous. Cut any lead-in that could open a dozen unrelated stories. Keep the real explanation for the final message.
+• By 2 seconds — A stranger watching on mute can name what went wrong. Let the photo prove a fact and the text supply personal stakes. Give viewers a plausible guess and one concrete reason to doubt it.
+• By 3 seconds — Get the other speaker’s reply on screen and land its twist aloud. Aim for 2–5 words. Correct the wrong detail, admit something worse or recognize evidence too quickly. Cut greetings, introductions and generic teasers.
+• 3–10 seconds — Establish urgency, make the first excuse funny and plant a shared detail naturally.
+• 10–30 seconds — Let a reasonable fix cause the next complication. Photo 2 changes the plan. Give the middle its own laugh.
+• 30–45 seconds — Offer a believable explanation, then let an earlier detail undermine it. Make the person in control switch tactics.
+• Ending — Return to the opening problem. Give the payoff its own bubble. Hold it about one second after speech, then cut. No reaction, explanation, extra roast or call to action.
+
+Use two fresh fictional names, one clear relationship and distinct texting habits. Aim for 28–42 short text bubbles and about 160–210 spoken words, starting near 160 words and 58–62 seconds. Count photos separately. Use contractions, fragments and specific everyday details. Check who knows what, where they are and what can happen in real time. Make the thread change the outcome. Plant any necessary person or rule early. Reject recycled premises, evidence and jokes from available prior scripts.
+
+Test both opening finalists privately at phone size without a title, muted first and then voiced. For each finalist, play only the first second once at normal speed on mute, then hide the screen. Name the surprising detail and the specific question that makes the next reply worth waiting for. Reject the hook if it needs a replay, tiny details, prior context or the second message to become interesting. Play that second again with sound. If the first words feel like a setup, rewrite or retake them. Only advance openings that pass both checks. Identify the precise question each leaves at three seconds. Reject vague confusion or an obvious ending. Choose the strongest opening. If neither works, revise the affected lines and photo plan and retest privately.
+
+PICTURE — EXACTLY TWO LAYERS
+
+1. Full-screen original 3D first-person voxel parkour. Use a fresh seed and one biome from emerald canyon, cherry blossom, frost peaks, lava ruins, golden mesa or sky islands. Build procedural geometry, directional lighting, shadows, distance fog, lanterns, bridges, platforms and smooth gravity-driven jumps. Keep moving continuously from frame 0. No copyrighted assets, HUD, crosshair or game UI.
+
+2. Compact opaque black (#000000) iMessage panel. All contacts, photos and messages stay inside it. No phone frame, border, outer shadow, rounded panel corners, captions or extra overlays.
+
+At 1080 × 1920, set panel x = 97 px and width = 886 px. Auto-size height so the bottom stays strictly above y = 1400 px. Split overflowing groups before rendering. Never shrink type or photos. Keep lower gameplay visible.
+
+• Group 0 starts at y = 222 px even with a photo. Include a 160 px dark header with a circular fictional avatar, contact name, blue back arrow and blue video icon. Remove the header afterward.
+• Later groups start at y = 338 px with a photo or 454 px for text only. Keep existing bubbles steady as new ones appear.
+• Incoming left #262628, outgoing right #1389FF, text #FFFFFF. Radius 34 px, horizontal padding 25 px, vertical padding 12 px, maximum bubble width 605 px, outer margin 33 px. Gap 8 px for the same speaker or 14 px on a switch. Curve the tail on the final bubble of each speaker run.
+• Inter Regular, 42 px, weight 400, line height 48 px. Use natural punctuation and full-color emoji support. Keep speaker, side, color and voice consistent. After frame 0, use a four-frame ease-out slide-in.
+
+PHOTO EVIDENCE
+
+Create at least three distinct, original, realistic smartphone photos. Display each as a rounded 558 × 558 px attachment, one per group. Use casual framing, natural light and one instantly visible detail. Avoid studio polish, text overlays, watermarks, recycled crops and filler.
+
+• 0–5 seconds, ideally frame 0 — Photo 1 shows surprising evidence and an ordinary-looking clue that makes sense twice. Hide the explanation.
+• 15–30 seconds — Photo 2 is a new shot that disproves an excuse or exposes the cost of a fix. The next reply must change the plan because of the visible detail. If the same reply works without the photo, redesign the beat.
+• 30–45 seconds — Include Photo 3. It must shift who seems right or change the meaning of Photo 1. Add a later photo only if it improves the payoff without spoiling it.
+
+Verify who took and sent each shot, when and why. Match faces, pets, clothes, rooms, props, positions and light across shots. Inspect actual crops at phone size. Hold each long enough to notice the clue and read the reaction. Sync a soft pop to each attachment.
+
+VOICES, TIMING AND MIX
+
+Record one continuous scene with two distinct, natural American voices. Supply the full finalized exchange and relationship before recording. Speak each bubble exactly as written, pronouncing amounts and abbreviations naturally. No narrator, robotic line-by-line local TTS, voice drift or imitation of real people.
+
+Give each speaker a motive, something to hide and a turning point. Privately mark one stressed word on key lines. Let confidence, hesitation or amusement change as evidence lands. Keep acting notes out of the bubbles and audio. Avoid constant yelling, forced laughter and repeated pitch rises.
+
+In every Short, both voices must sound like real people reacting to each other from the first word to the last. Never use a robotic or synthetic-sounding voice from any source, even for one line or as a fallback. Keep each character’s voice recognizable as their emotions change. Carry the feeling across consecutive bubbles and let the other person’s words or a new photo change the next delivery.
+
+Act out the emotion through breath, pace, pitch, emphasis and vocal effort. Choose only the reactions the scene calls for.
+
+• Anger — Let the words get sharper as frustration builds. When the character loses their temper, shout the word or phrase that pushed them over the edge.
+• Secrecy — Drop into a genuine, close, breathy whisper for the secret. Keep every word clear.
+• Panic — Catch a breath, rush the correction, then slow down as the character tries to sound calm.
+• Shock or disbelief — Go quiet for a beat, then stress the exact detail that sounds impossible.
+• Embarrassment or guilt — Hesitate just before the admission and let the voice soften as the truth comes out.
+• Amusement or sarcasm — Let a smile slip into the voice, hold back a laugh or deliver the comeback completely deadpan.
+• Hurt or disappointment — Let the energy fall away. A short, quiet reply can carry the whole reaction.
+
+Keep ordinary lines conversational so emotional turns stand out. Perform shouts and whispers in the original take. Changing volume or pitch alone cannot create them. Keep whispers intelligible and shouts clear without clipping.
+
+Before using a take, listen to it with the surrounding dialogue at normal speed, without reading the script. Check that you can hear what changed and why. Retake any line with mechanical rhythm, unnatural pauses, repetitive inflection, misplaced emphasis or an emotion that doesn’t fit. Recheck the full exchange after timing edits and mixing. If natural, expressive voices are unavailable, report the limitation and never substitute robotic audio.
+
+Audition two contrasting reads of the opening, the response to Photo 2 and the final exchange. Choose in context. Try 0.10–0.20 seconds for a comeback, 0.25–0.45 seconds for a reluctant admission and a motivated beat before the payoff. Count pauses already in the take. Time real performances. Cut filler before forcing speed. If necessary, tighten gently with pitch preserved, roughly 1.05×–1.18×, only while natural. Realign after edits.
+
+Measure speech boundaries with silence and energy analysis plus dynamic programming. Check against words and waveforms. Align every bubble to its own spoken onset, including consecutive messages from one speaker. Never space them evenly. Sync subtle send, receive and photo pops to entrance frames. Protect breaths, consonants and the last word.
+
+EXPORT AND QUALITY CONTROL
+
+• One vertical 1080 × 1920 MP4, 9:16, constant 30 fps, H.264, yuv420p. Target 48–62 seconds. Hard limits 45–65 seconds. No black opening frames, intro, outro, watermark or channel logo.
+• AAC, 48 kHz, 160 kbps mono. Master to −15.0 LUFS integrated and true peak at or below −1.5 dBTP. Zero clipping. Measure the decoded final MP4 after AAC encoding.
+• Run ffprobe and a full decode. Inspect every video frame timestamp for CFR. Verify stream settings, duration, bitrate, channel count and audio drift. Check for black frames, freezes, clipping and truncated words.
+• Check panel bounds, wrapping, tails, sides, header removal, photo count and timing, legibility and gameplay motion. Compare each bubble and sound cue to its intended onset. Aim within one 30 fps frame, about 33 ms. Report the worst measured offset and any misses.
+• Play the final MP4 in full at normal speed. Review it muted for instant clarity, reading time and payoff. Listen audio-only for distinct voices, emotion and natural timing. Check the first word, fast exchanges, photos and final line by eye and ear. Rewatch the first three seconds after the ending.
+• Repair defects, rerender and rerun affected checks. Never claim an unperformed test. If a required tool is unavailable, identify the exact limitation. Never invent a render, measurement, playback or attachment.
+
+FINAL DELIVERY
+
+Attach the single finished MP4 privately in this chat. Use APPROVED only if every check passes. Otherwise use REVIEW and identify the unresolved issue or unperformed check.
+
+Report measured duration, integrated LUFS, true peak in dBTP and sync results. Under the MP4, provide these four ready-to-paste fields on separate lines.
+
+Primary Title — [Specific conflict without the spoiler]
+Alternate Title 1 — [A different angle on the same incident]
+Alternate Title 2 — [A third distinct angle]
+Description — [One sentence followed by exactly five relevant hashtags]
+
+Replace the bracketed instructions with finished copy. Avoid vague clickbait and spoilers. End after this one Short.
+
+START NOW WITH THE FIRST RESPONSE ONLY. WAIT FOR MY IDEA.
