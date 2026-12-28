@@ -8,8 +8,9 @@ two fictional speakers, at least three original photo reveals and a moving
 
 ## Start in chat
 
-Open this repository in an agent that reads AGENTS.md and has private image
-generation, natural multi-speaker dialogue generation, media playback, file
+Open this repository in **Antigravity** (including Antigravity Web Remote
+Agents) or any agent that reads `AGENTS.md` and has private image generation,
+natural multi-speaker dialogue generation, media inspection/playback, file
 delivery and shell tools. Send **Start GremlinTexts** and answer the question.
 You can also supply the idea up front or say **surprise me**.
 
@@ -25,8 +26,10 @@ workflow must report unavailable steps and never fall back to robotic speech.
 ## Run from a terminal
 
 Use Python 3.11+, FFmpeg and ffprobe with libx264 and AAC, g++ with C++17,
-fontconfig, Inter Regular and Noto Color Emoji. For example, on recent Debian
-or Ubuntu installations with these packages available, run
+fontconfig, Inter Regular and Noto Color Emoji. In Antigravity Web Remote
+Agents, [the repository environment config](.agents/environment.json) installs
+these automatically on startup. On Debian or Ubuntu installations, you can also
+install them manually:
 
 ```sh
 sudo apt install python3-venv ffmpeg g++ fontconfig fonts-inter fonts-noto-color-emoji
@@ -36,19 +39,17 @@ python -m pip install -r requirements.txt
 python -m gremlin
 ```
 
-The interactive command waits for one idea, then uses the installed, signed-in
-Codex CLI in workspace-write mode. Use an agent profile with the required
-media tools already enabled. The CLI prints the private file path and report
-when ready. If the local CLI lacks those tools, use the chat workflow above
-with a capable host. Use INTER_FONT and EMOJI_FONT to point at explicit
-font files if fontconfig does not find the correct faces.
+Running `python -m gremlin` interactively waits for one idea, allocates a
+private job under `.private/<random-id>/`, and prints instructions to continue
+production directly with Antigravity's agent (instead of spawning Codex CLI).
+Use `INTER_FONT` and `EMOJI_FONT` to point at explicit font files if fontconfig
+does not find the correct faces.
 
 All production material is stored under `.private/<random-id>/` and ignored
 by Git. Keep this directory private. It contains the original idea, production
 logs, takes, review records and final video. There is no social, messaging or
-publishing integration. The CLI uses your configured Codex session, so the
-creative workflow needs the same privacy permissions as that session.
-The Python renderer and tests require no network or API keys.
+publishing integration. The Python renderer and tests require no network or
+API keys.
 
 ## Private job format
 

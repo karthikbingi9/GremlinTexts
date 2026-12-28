@@ -1,8 +1,7 @@
-"""Run the creative agent or a single local production operation."""
+"""Run a single local production operation or prepare a private job for Antigravity."""
 import argparse
 import os
 from pathlib import Path
-import shutil
 import subprocess
 import sys
 
@@ -17,23 +16,13 @@ def start():
     if not idea:
         return
     job = new_job(idea)
-    if not shutil.which("codex"):
-        raise RuntimeError(f"Codex CLI unavailable. Resume in a capable agent with {job}.")
-    task = (f"Produce one GremlinTexts Short. The idea is already supplied in "
-            f"{job.relative_to(ROOT)}/idea.txt. Use that existing job. "
-            "Read .agents/skills/gremlin-texts/SKILL.md and start after the question. "
-            "Work privately, never publish or commit. Report unavailable capabilities honestly.")
-    with (job/"production.log").open("w") as log:
-        result = subprocess.run(["codex","exec","--ephemeral","--sandbox","workspace-write","-"],
-                                input=task,text=True,cwd=ROOT,stdout=subprocess.PIPE,stderr=log)
-    if result.returncode:
-        raise RuntimeError(f"Production agent failed. See private log in {job}")
-    if (job/"qa.json").exists():
-        print(job/"Short.mp4")
-        print(delivery(job))
-    else:
-        print("REVIEW — No checked MP4 was produced.")
-        print(result.stdout.strip())
+    rel = job.relative_to(ROOT)
+    print(rel)
+    print(
+        "REVIEW — Private job initialized for Antigravity. "
+        f"Run production directly in Antigravity with {rel}/idea.txt and "
+        ".agents/skills/gremlin-texts/SKILL.md."
+    )
 
 
 def main():

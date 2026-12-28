@@ -67,15 +67,16 @@ class Tests(unittest.TestCase):
              patch("gremlin.production.PRIVATE",Path(tmp)), \
              patch("builtins.input",return_value="surprise me"), \
              patch("builtins.print") as output, \
-             patch("shutil.which",return_value="/mock/codex"), \
              patch("subprocess.run") as run:
-            run.return_value = subprocess.CompletedProcess([],0,stdout="Voice tool unavailable")
             start()
             self.assertEqual(output.call_args_list[0].args,(QUESTION,))
-            self.assertEqual(next(Path(tmp).glob("*/idea.txt")).read_text(),"surprise me")
-            run.assert_called_once()
-            self.assertIn("idea.txt",run.call_args.kwargs["input"])
-            self.assertIn("REVIEW",output.call_args_list[1].args[0])
+            idea_file = next(Path(tmp).glob("*/idea.txt"))
+            self.assertEqual(idea_file.read_text(),"surprise me")
+            run.assert_not_called()
+            printed = " ".join(str(a) for call in output.call_args_list[1:] for a in call.args)
+            self.assertIn(str(idea_file.parent.relative_to(ROOT)),printed)
+            self.assertIn("Antigravity",printed)
+            self.assertIn("REVIEW",printed)
 
     def test_dp(self):
         times, end, _ = boundaries(self.samples, self.scene["lines"])

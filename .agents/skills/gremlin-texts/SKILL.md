@@ -18,21 +18,25 @@ the user's premise and constraints. For "surprise me", choose the premise yourse
 The agent does the creative work, generates the assets, runs the renderer, inspects
 the result and repairs it without asking the user for files or decisions.
 
-1. Work from the repository root. Reuse the assigned job if present. Otherwise
-   pipe the idea to `python -m gremlin new` on stdin. Use its returned path as JOB.
-   Keep every draft, take, audition and test there. Never send private data to
-   third-party services, upload or post. Use only permitted in-session creative
-   tools or authorized local resources. Prevent intermediate assets from being
-   displayed or delivered. Check capability limits, existing private scripts
-   and histories before production. Record the scope of the originality check.
+1. Work from the repository root using Antigravity's agent directly (never
+   invoke Codex CLI). Reuse the assigned job if present. Otherwise pipe the idea
+   to `python -m gremlin new` on stdin. Use its returned path as JOB. Keep every
+   draft, take, audition and test there. Never send private data to third-party
+   services, upload or post. Use only permitted in-session creative tools or
+   authorized local resources. If a tool (such as `generate_image`) writes to
+   the conversation artifact directory, move those files into JOB and delete
+   the artifact copies so intermediate assets are never displayed or delivered.
+   Check capability limits, existing private scripts and histories before
+   production. Record the scope of the originality check.
 2. Plan privately in JOB. Cover relationship, goals, stakes, timeline, two
    interpretations of the clue, three endings, ten openings, comparisons,
    the precise one- and three-second questions, the numbered draft, cast,
    stress marks, photo continuity and final copy. Apply the brief's pacing,
    readability and logic tests, including the **first second** test. Never
    replace the user's idea with a stock template.
-3. Use an image-generation tool to make a fictional avatar and original
-   realistic phone shots. Generate actual new views, using prior shots for
+3. Use `generate_image` (or an equivalent private image-generation tool) to make
+   a fictional avatar and original realistic phone shots, moving outputs into
+   JOB immediately. Generate actual new views, using prior shots for
    continuity. Keep the decisive detail inside each centered square crop.
    Use a natural dialogue performance tool capable of two consistent American
    characters in one scene. Supply relationship, complete exchange, motives,
@@ -59,12 +63,14 @@ the result and repairs it without asking the user for files or decisions.
    in the brief. Recheck the new audio from scratch after an edit.
 6. Run `python -m gremlin render JOB`. Review qa.json including every cue,
    examine any outliers, fix defects, and rerender. Inspect the decoded file
-   at normal speed, muted, audio-only and together. Rewatch the opening in
-   light of the payoff. Do all subjective checks listed in the brief. Never
-   infer playback, speech content or performance quality from a waveform or
-   contact sheet. Fill review.json from review-template.json for this exact
-   render. Record only genuine observations, leaving unavailable checks false
-   with a concrete issue. Repeat affected reviews after repairs.
+   at normal speed, muted, audio-only and together (using multimodal media
+   inspection when available, without inventing real-time 1x playback on
+   headless remote VMs). Rewatch the opening in light of the payoff. Do all
+   subjective checks listed in the brief. Never infer playback, speech content
+   or performance quality from a waveform or contact sheet. Fill review.json
+   from review-template.json for this exact render. Record only genuine
+   observations, leaving unavailable checks false with a concrete issue.
+   Repeat affected reviews after repairs.
 7. Run `python -m gremlin report JOB`. Deliver exactly one private Short.mp4
    in the requesting chat with the resulting status, numbers, unresolved
    issues and four copy fields. In a terminal return the private path.

@@ -19,3 +19,12 @@ ordinary development work. Do not launch a production run for those requests.
 Keep all media and transcripts under the ignored `.private/` directory. Run
 `python -m unittest -v` after changes. Run the native export test when changing
 rendering, audio or QA.
+
+For Antigravity Web Remote Agents, run production directly through
+Antigravity's agent (`gremlin-texts` skill, `generate_image`, multimodal
+`view_file` inspection, and `python -m gremlin` subcommands) instead of Codex
+CLI. Move any images generated into the conversation artifact directory into
+`.private/<job>/` and remove the artifact copies so intermediate media never
+leaves `.private/`. Do not claim real-time 1x playback reviews on headless
+remote VMs unless actually performed; record unavailable checks honestly in
+`review.json`.
