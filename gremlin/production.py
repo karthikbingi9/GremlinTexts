@@ -2,7 +2,6 @@
 import json
 from pathlib import Path
 import re
-import secrets
 import subprocess
 import tempfile
 
@@ -13,19 +12,26 @@ from . import BIOMES, FPS, RATE
 from .audio import boundaries, decode, master, mix
 from .panel import layout, panel_stream
 from .qa import audit, delivery, REVIEWS
+from .topics import allocate, history, reserve
 
 ROOT = Path(__file__).resolve().parents[1]
 PRIVATE = ROOT/".private"
 
 
 def new_job(idea):
-    if not idea.strip():
-        raise ValueError("Missing idea")
-    job = PRIVATE/secrets.token_hex(8)
-    job.mkdir(parents=True, mode=0o700)
-    (job/"idea.txt").write_text(idea)
-    (job/"seed").write_text(str(secrets.randbits(32)))
-    return job
+    return reserve(PRIVATE, idea)
+
+
+def pending_job():
+    return allocate(PRIVATE)
+
+
+def choose_topic(job, idea):
+    return reserve(PRIVATE, idea, job)
+
+
+def prior_topics():
+    return list(history(PRIVATE))
 
 
 def save(path, data):

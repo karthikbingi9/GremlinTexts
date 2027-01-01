@@ -1,18 +1,12 @@
 # GremlinTexts
 
-For a request to start or make a Short in this project, use the local
-`gremlin-texts` workflow. If the user hasn't given a premise or asked for a
-surprise, reply **only** with the following line and end the turn immediately.
-Do no setup, brainstorming, file reads or tool calls first.
-
-What’s your idea for this Short? One sentence is enough.
-
-Treat the answer as the idea for that pending request. Once the user supplies
-an idea (including "surprise me"), follow
-`.agents/skills/gremlin-texts/SKILL.md` from production onward. Start directly
-when the user already provided the idea. Keep the entire job private. Do not
-publish, message anyone, schedule, commit production assets or use paid services
-without authorization.
+For a request to start or make a Short in this project, immediately follow
+`.agents/skills/gremlin-texts/SKILL.md`. Automatically select one interesting,
+original premise after checking available production history. Never ask the user
+for a video idea or offer an idea picker. Reserve the chosen topic in a private
+job before production; reject reused premises, evidence and punchlines.
+Keep the entire job private. Do not publish, message anyone, schedule, commit
+production assets or use paid services without authorization.
 
 Engineering, documentation, testing and questions about this project are
 ordinary development work. Do not launch a production run for those requests.

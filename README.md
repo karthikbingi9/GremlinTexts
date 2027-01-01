@@ -1,17 +1,15 @@
 # GremlinTexts
 
-Start with one idea. Produce one private, vertical iMessage comedy Short with
-two fictional speakers, at least three original photo reveals and a moving
-3D voxel course. The opening question is always
-
-> What’s your idea for this Short? One sentence is enough.
+Automatically choose one original topic and produce one private, vertical
+iMessage comedy Short with two fictional speakers, at least three original
+photo reveals and a moving 3D voxel course. No topic input is required.
 
 ## Start in chat
 
 Open this repository in an agent that reads AGENTS.md and has private image
 generation, natural multi-speaker dialogue generation, media playback, file
-delivery and shell tools. Send **Start GremlinTexts** and answer the question.
-You can also supply the idea up front or say **surprise me**.
+delivery and shell tools. Send **Start GremlinTexts**. The agent chooses a
+fresh topic and begins production without asking you for an idea.
 
 The [production workflow](.agents/skills/gremlin-texts/SKILL.md) directs the
 agent through the [original brief](.agents/skills/gremlin-texts/One-iMessage-Short-Prompt.txt).
@@ -36,10 +34,11 @@ python -m pip install -r requirements.txt
 python -m gremlin
 ```
 
-The interactive command waits for one idea, then uses the installed, signed-in
+The command starts automatically and uses the installed, signed-in
 Codex CLI in workspace-write mode. Use an agent profile with the required
 media tools already enabled. The CLI prints the private file path and report
-when ready. If the local CLI lacks those tools, use the chat workflow above
+when ready. The production agent examines prior topics and reserves one new
+premise before writing or rendering. If the local CLI lacks those tools, use the chat workflow above
 with a capable host. Use INTER_FONT and EMOJI_FONT to point at explicit
 font files if fontconfig does not find the correct faces.
 
@@ -52,17 +51,26 @@ The Python renderer and tests require no network or API keys.
 
 ## Private job format
 
-This section is for the producing agent and developers. The viewer only supplies
-the idea. Run all commands at the project root. Use the returned private path
+This section is for the producing agent and developers. The viewer does not
+supply an idea. Run all commands at the project root. Use the returned private path
 in place of JOB.
 
 | Command | Result |
 | --- | --- |
-| `python -m gremlin new` | Read idea from stdin and allocate a fresh job and seed |
+| `python -m gremlin history` | List privately recorded prior premises for the production agent |
+| `python -m gremlin new` | Reserve the agent-selected premise from stdin, allocate a fresh job and seed |
+| `python -m gremlin choose JOB` | Reserve the agent-selected premise in a preallocated CLI job |
 | `python -m gremlin hook JOB/a` | Make a private 360 × 640, three-second audition from a two-line take |
 | `python -m gremlin plan JOB` | Inspect timing.json, counts, photo groups, pacing notes and waveform.png |
 | `python -m gremlin render JOB` | Render Short.mp4, decode and inspect it, write qa.json and review-template.json |
 | `python -m gremlin report JOB` | Verify the MP4 digest and print status, measurements and copy |
+
+Use the same private workspace across runs to retain topic history. Existing
+`.private/*/idea.txt` records and optional `.private/prior-topics.txt` (one
+premise per line) are checked for identical and close textual matches. The
+agent additionally checks semantic duplicates against available scripts and
+titles. A new workspace without historical records cannot guarantee that an
+older video is not repeated. Prior topic records stay ignored by Git.
 
 Keep the generated seed file. Add a fictional avatar.png (at least 86 px),
 scene.wav (the full continuously acted exchange, no music or cues), original

@@ -1,25 +1,32 @@
 ---
 name: gremlin-texts
-description: Produce exactly one private, idea-driven dark-mode iMessage comedy Short with three or more original evidence photos, continuous two-person acting, 3D voxel parkour and measured MP4 QA. Use when starting GremlinTexts or making a Short in this repository.
+description: Produce exactly one private, automatically selected dark-mode iMessage comedy Short with three or more original evidence photos, continuous two-person acting, 3D voxel parkour and measured MP4 QA. Use when starting GremlinTexts or making a Short in this repository.
 ---
 
 # One Short
 
-With no idea, respond with exactly the following two sentences and end the turn.
-Do nothing else before the reply.
-
-What’s your idea for this Short? One sentence is enough.
+Start immediately; do not ask the user to supply or choose a topic.
 
 ## Production
 
-With the idea supplied, read [the entire production brief](One-iMessage-Short-Prompt.txt).
-The initial question has been answered. Apply every subsequent section. Preserve
-the user's premise and constraints. For "surprise me", choose the premise yourself.
-The agent does the creative work, generates the assets, runs the renderer, inspects
-the result and repairs it without asking the user for files or decisions.
+Read [the entire production brief](One-iMessage-Short-Prompt.txt) and apply all
+sections. The agent does the creative work, generates the assets, runs the
+renderer, inspects the result and repairs it without asking for ideas or files.
 
-1. Work from the repository root. Reuse the assigned job if present. Otherwise
-   pipe the idea to `python -m gremlin new` on stdin. Use its returned path as JOB.
+1. Work from the repository root. Run `python -m gremlin history` and inspect
+   available private prior scripts, titles and other authorized history.
+   Compare several fresh candidate premises privately by instant hook,
+   relatability, escalation and unexpected payoff. Reject semantic repeats
+   even with renamed characters or rewritten wording. Choose one, write a
+   specific one-sentence premise that includes the conflict and the final
+   twist, then pipe it to `python -m gremlin new` on stdin. If a CLI job path
+   was supplied, reuse it and pipe the premise to `python -m gremlin choose JOB`
+   instead (if idea.txt already exists, resume that same topic). The commands
+   reserve the idea privately and reject literal/near-text repeats; if rejected,
+   choose a different premise and retry before generating assets. Do not
+   substitute a similar premise to evade the check. Record the coverage of
+   history and the semantic comparison privately; do not claim global
+   uniqueness if earlier material is unavailable. Use the resulting job as JOB.
    Keep every draft, take, audition and test there. Never send private data to
    third-party services, upload or post. Use only permitted in-session creative
    tools or authorized local resources. Prevent intermediate assets from being
@@ -30,7 +37,7 @@ the result and repairs it without asking the user for files or decisions.
    the precise one- and three-second questions, the numbered draft, cast,
    stress marks, photo continuity and final copy. Apply the brief's pacing,
    readability and logic tests, including the **first second** test. Never
-   replace the user's idea with a stock template.
+   replace the selected idea with a stock template.
 3. Use an image-generation tool to make a fictional avatar and original
    realistic phone shots. Generate actual new views, using prior shots for
    continuity. Keep the decisive detail inside each centered square crop.

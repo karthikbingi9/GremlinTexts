@@ -11,7 +11,7 @@ import wave
 import numpy as np
 from PIL import Image, ImageDraw
 
-from gremlin import QUESTION, RATE
+from gremlin import RATE
 from gremlin.audio import boundaries, pop, lag_ms
 from gremlin.panel import layout, wrap, measure
 from gremlin.production import render, validate, save
@@ -53,29 +53,6 @@ class Tests(unittest.TestCase):
         self.addCleanup(folder.cleanup)
         self.job = Path(folder.name)
         self.scene, self.samples, self.starts = calibration(self.job)
-
-    def test_question(self):
-        proc = subprocess.run([sys.executable,"-m","gremlin"],input="",text=True,
-                              capture_output=True,check=True)
-        self.assertEqual(proc.stdout,QUESTION+"\n")
-        self.assertEqual(proc.stderr,"")
-
-    def test_idea_dispatch(self):
-        from gremlin.__main__ import start
-        from gremlin.production import ROOT
-        with tempfile.TemporaryDirectory(dir=ROOT) as tmp, \
-             patch("gremlin.production.PRIVATE",Path(tmp)), \
-             patch("builtins.input",return_value="surprise me"), \
-             patch("builtins.print") as output, \
-             patch("shutil.which",return_value="/mock/codex"), \
-             patch("subprocess.run") as run:
-            run.return_value = subprocess.CompletedProcess([],0,stdout="Voice tool unavailable")
-            start()
-            self.assertEqual(output.call_args_list[0].args,(QUESTION,))
-            self.assertEqual(next(Path(tmp).glob("*/idea.txt")).read_text(),"surprise me")
-            run.assert_called_once()
-            self.assertIn("idea.txt",run.call_args.kwargs["input"])
-            self.assertIn("REVIEW",output.call_args_list[1].args[0])
 
     def test_dp(self):
         times, end, _ = boundaries(self.samples, self.scene["lines"])

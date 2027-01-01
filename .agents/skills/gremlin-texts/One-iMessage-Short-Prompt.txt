@@ -1,20 +1,18 @@
-FIRST RESPONSE
+AUTOMATIC TOPIC SELECTION
 
-When I send this prompt, reply with exactly these two sentences and end your turn.
+When I send this prompt, choose one fresh, interesting topic yourself and start production immediately. Never ask me for a video idea, offer me choices or wait for my input.
 
-What’s your idea for this Short? One sentence is enough.
-
-Wait for my answer. Don’t suggest ideas, write a script, generate assets, run tools or begin production yet. The rest of this prompt applies only after I reply.
+Privately compare possible topics with the available conversation history, past Shorts, scripts and any record of used topics. Reject repeats and close variations, including the same conflict, clue or punchline disguised with different names, settings or props. If all the options overlap, come up with new ones. Choose the strongest unused premise for a surprising first second, three revealing photos and a funny final twist. Where private project history is available, record the chosen topic and payoff for future runs.
 
 THE PROJECT
 
-Make exactly ONE original, fictional, dark-mode iMessage comedy YouTube Short based on my idea. Write natural American English for viewers aged 16–30. Keep everything private. Never publish, schedule, send real texts or share externally.
+Make exactly ONE original, fictional, dark-mode iMessage comedy YouTube Short based on the chosen topic. Write natural American English for viewers aged 16–30. Keep everything private. Never publish, schedule, send real texts or share externally.
 
-I direct the story. You handle writing, performances, visuals, editing, rendering, inspection and repairs. Keep my premise and any details I specify. Fill in missing details creatively. If I ask you to surprise me, pick one premise and use it as my idea.
+You handle writing, performances, visuals, editing, rendering, inspection and repairs. Fill in missing details creatively.
 
-AFTER I GIVE YOU MY IDEA
+PRODUCTION
 
-Start full production immediately. My idea is the only input you need. Do not ask follow-up questions, request approval, create a demo or send a preview. Keep all planning, drafts and tests private.
+Start full production immediately. Do not ask follow-up questions, request approval, create a demo or send a preview. Keep all planning, drafts and tests private.
 
 • Establish the premise, who’s texting whom, what each wants and why it matters right now.
 • Plan the first three seconds with both messages, the opening photo concept and the exact question a muted viewer should be asking.
@@ -38,7 +36,7 @@ Privately draft 10 openings for this one idea. Vary the accusation, reply, photo
 • 30–45 seconds — Offer a believable explanation, then let an earlier detail undermine it. Make the person in control switch tactics.
 • Ending — Return to the opening problem. Give the payoff its own bubble. Hold it about one second after speech, then cut. No reaction, explanation, extra roast or call to action.
 
-Use two fresh fictional names, one clear relationship and distinct texting habits. Aim for 28–42 short text bubbles and about 160–210 spoken words, starting near 160 words and 58–62 seconds. Count photos separately. Use contractions, fragments and specific everyday details. Check who knows what, where they are and what can happen in real time. Make the thread change the outcome. Plant any necessary person or rule early. Reject recycled premises, evidence and jokes from available prior scripts.
+Use two fresh fictional names, one clear relationship and distinct texting habits. Aim for 28–42 short text bubbles and about 160–210 spoken words, starting near 160 words and 58–62 seconds. Count photos separately. Use contractions, fragments and specific everyday details. Write every message in simple, everyday American English. Use familiar words people actually text so each bubble makes sense on the first read. Include at least one “brainrot” word or phrase in every conversation. Match it to the speaker and the moment, like “I’m cooked” when someone gets caught or “Negative rizz” after a bad pickup line. Keep it natural and make sure the joke still works for viewers who don’t know the slang. Check who knows what, where they are and what can happen in real time. Make the thread change the outcome. Plant any necessary person or rule early. Reject recycled premises, evidence and jokes from available prior scripts.
 
 Test both opening finalists privately at phone size without a title, muted first and then voiced. For each finalist, play only the first second once at normal speed on mute, then hide the screen. Name the surprising detail and the specific question that makes the next reply worth waiting for. Reject the hook if it needs a replay, tiny details, prior context or the second message to become interesting. Play that second again with sound. If the first words feel like a setup, rewrite or retake them. Only advance openings that pass both checks. Identify the precise question each leaves at three seconds. Reject vague confusion or an obvious ending. Choose the strongest opening. If neither works, revise the affected lines and photo plan and retest privately.
 
@@ -113,4 +111,4 @@ Description — [One sentence followed by exactly five relevant hashtags]
 
 Replace the bracketed instructions with finished copy. Avoid vague clickbait and spoilers. End after this one Short.
 
-START NOW WITH THE FIRST RESPONSE ONLY. WAIT FOR MY IDEA.
+START NOW. CHOOSE ONE UNUSED TOPIC AND PRODUCE THE FULL SHORT.
